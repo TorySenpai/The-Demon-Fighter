@@ -1,0 +1,1 @@
+fade_to_room(rm_intro_ch1, 0.01);

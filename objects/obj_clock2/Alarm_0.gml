@@ -1,0 +1,1 @@
+fade_to_room(rm_srart3, 0.02)

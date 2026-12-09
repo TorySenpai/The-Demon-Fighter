@@ -1,0 +1,1 @@
+fade_to_room(rm_start16, 0.02)

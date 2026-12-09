@@ -1,0 +1,1 @@
+audio_stop_sound(The_Last_Blessing)

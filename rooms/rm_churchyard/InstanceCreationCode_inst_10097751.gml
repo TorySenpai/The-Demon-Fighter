@@ -1,0 +1,3 @@
+target_x = 35;
+target_y = 140;
+target_rm = rm_church_crypt;

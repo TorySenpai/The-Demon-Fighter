@@ -1,0 +1,11 @@
+fragments = [];
+text = "";
+visible_characters = 0;
+full_text = false;
+typing_speed = 0.3;
+active = false;
+current_typing_sound = snd_typing;
+default_typing_sound = snd_typing;
+last_visible_characters = 0;
+visible = true;
+depth = -100000;

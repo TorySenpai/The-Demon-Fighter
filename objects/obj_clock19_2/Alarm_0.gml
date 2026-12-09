@@ -1,0 +1,1 @@
+audio_play_sound(snd_chapter_1, 999, false)

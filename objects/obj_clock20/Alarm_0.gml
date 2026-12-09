@@ -1,0 +1,1 @@
+fade_to_room(rm_church_into, 0.01);

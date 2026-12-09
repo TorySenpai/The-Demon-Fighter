@@ -1,0 +1,1 @@
+audio_play_sound(The_Last_Blessing, 120, false);

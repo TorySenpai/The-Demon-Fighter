@@ -1,0 +1,1 @@
+global.quit_allowed = true;

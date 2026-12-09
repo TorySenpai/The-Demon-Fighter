@@ -1,0 +1,1 @@
+room_to_save = room_get_name(room);
